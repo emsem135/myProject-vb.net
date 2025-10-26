@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head runat="server">
-    <title>Register - MinolForm</title>
+    <title>Register - BUS</title>
     <style>
         body {
             background: #181818;

@@ -3,7 +3,7 @@
 <!DOCTYPE html>
 <html>
 <head runat="server">
-    <title>Home - Jeepneypassenger</title>
+    <title>Home -  BUS</title>
     <style>
         body { background:#05060A; color:#e6eef6; font-family:'Segoe UI',sans-serif; margin:0; }
         .topbar {
@@ -32,7 +32,7 @@
 <body>
     <form id="form1" runat="server">
         <div class="topbar">
-            <div class="brand">Jeepneypassenger Dashboard</div>
+            <div class="brand"> BUS Dashboard</div>
             <div class="actions">
                 <asp:Label ID="lblWelcome" runat="server" Text=""></asp:Label>
                 <asp:Button ID="btnAdd" runat="server" CssClass="btn primary" Text="Register New User" OnClick="btnAdd_Click" />
